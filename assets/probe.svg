@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 290" width="850" height="290" role="img" aria-label="Animated Claude Code chat with RigPolice Probe. The user asks: take a snapshot of my pc and tell me if anything looks off. Claude calls rigprobe 37 times and answers: nothing is failing, but a few BIOS settings deserve a look. Intel Adaptive Thermal Monitor is Disabled, PL1 and PL2 are 253 W, AC loadline is 50 against DC 110. Memory runs at its rated 6400.">
+  <style>
+    text {
+      font-family: 'Cascadia Code', 'Cascadia Mono', Consolas, 'JetBrains Mono', monospace;
+      font-size: 13px;
+      fill: #E8F0FF;
+      white-space: pre;
+    }
+    .muted  { fill: #6B85B8; }
+    .amber  { fill: #FFC957; }
+    .green  { fill: #3FE07C; }
+    .bold   { font-weight: 600; }
+
+    .cover {
+      transform-box: fill-box;
+      transform-origin: right;
+      animation: type 2s steps(58) .6s forwards;
+    }
+    .scan {
+      stroke: #3FE07C;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      animation: draw 1.2s cubic-bezier(.4, 0, .2, 1) 3s forwards;
+    }
+    .fade  { opacity: 0; animation: fade .5s forwards; }
+    .caret { opacity: 0; animation: blink 1.1s steps(1) 8.3s infinite; }
+
+    @keyframes type  { to { transform: scaleX(0); } }
+    @keyframes draw  { to { stroke-dashoffset: 0; } }
+    @keyframes fade  { to { opacity: 1; } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cover, .scan, .fade, .caret { animation: none; }
+      .cover { transform: scaleX(0); }
+      .scan { stroke-dashoffset: 0; }
+      .fade, .caret { opacity: 1; }
+    }
+  </style>
+
+  <!-- console window -->
+  <rect x="1" y="1" width="848" height="288" rx="10" fill="#012456" stroke="#1B3A6B" stroke-width="1.5"/>
+  <path d="M1 11 A10 10 0 0 1 11 1 H839 A10 10 0 0 1 849 11 V35 H1 Z" fill="#0A1F44"/>
+  <line x1="1" y1="35" x2="849" y2="35" stroke="#1B3A6B" stroke-width="1"/>
+  <text x="18" y="23" style="font-size:12px" class="muted">Claude Code — rigprobe</text>
+  <!-- window controls -->
+  <line x1="770" y1="18" x2="780" y2="18" stroke="#6B85B8" stroke-width="1.5"/>
+  <rect x="795" y="13" width="10" height="10" fill="none" stroke="#6B85B8" stroke-width="1.5"/>
+  <path d="M821 13 L831 23 M831 13 L821 23" stroke="#6B85B8" stroke-width="1.5"/>
+
+  <!-- prompt, typed -->
+  <text x="30" y="66" style="font-size:14px"><tspan class="green">❯ </tspan><tspan class="amber">take a snapshot of my pc and tell me if anything looks off</tspan></text>
+  <rect class="cover" x="46" y="50" width="500" height="24" fill="#012456"/>
+
+  <!-- measuring -->
+  <line x1="30" y1="82" x2="820" y2="82" stroke="#123B77" stroke-width="1" stroke-dasharray="3 5"/>
+  <line class="scan" pathLength="1" x1="30" y1="82" x2="820" y2="82"/>
+
+  <!-- answer, quoted from a real session -->
+  <text class="fade" style="animation-delay:2.9s" x="30" y="104" xml:space="preserve"><tspan class="muted">  Called rigprobe </tspan><tspan class="bold">37</tspan><tspan class="muted"> times</tspan></text>
+  <text class="fade" style="animation-delay:4.3s" x="30" y="134" xml:space="preserve"><tspan class="green">● </tspan>Nothing is failing, but a few BIOS settings deserve a look.</text>
+  <text class="fade" style="animation-delay:5.0s" x="30" y="158" xml:space="preserve">  1. <tspan class="bold">CPU thermal throttling may be off:</tspan> Intel Adaptive Thermal Monitor is <tspan class="amber">Disabled</tspan>.</text>
+  <text class="fade" style="animation-delay:5.7s" x="30" y="180" xml:space="preserve">  2. <tspan class="bold">The i9-14900F runs well above its 65 W base power:</tspan> both PL1 and PL2 are <tspan class="amber">253 W</tspan></text>
+  <text class="fade" style="animation-delay:6.4s" x="30" y="202" xml:space="preserve">  3. <tspan class="bold">The CPU looks undervolted:</tspan> AC loadline is <tspan class="amber">50</tspan> against DC <tspan class="amber">110</tspan></text>
+  <text class="fade" style="animation-delay:7.1s" x="30" y="226" xml:space="preserve">  <tspan class="green">Looks good</tspan>  Memory: 64 GB runs at its rated <tspan class="green">6400</tspan> with XMP on.</text>
+
+  <!-- name line -->
+  <text class="fade" style="font-size:15px;animation-delay:7.8s" x="30" y="263"><tspan class="green"># </tspan><tspan class="bold">RigPolice Probe</tspan><tspan class="muted"> · your AI agent checks your BIOS and sensors · read-only</tspan></text>
+  <rect class="caret" x="684" y="251" width="8" height="15" fill="#3FE07C"/>
+</svg>
