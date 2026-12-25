@@ -37,7 +37,7 @@ A tweak is worth keeping only if you can measure it. These free browser tests on
   <a href="https://github.com/vadyaravadim/rigpolice-probe"><img src="assets/probe.svg" alt="Animated Claude Code chat with RigPolice Probe. The user asks: take a snapshot of my pc and tell me if anything looks off. Claude calls rigprobe 37 times and answers: nothing is failing, but a few BIOS settings deserve a look. Intel Adaptive Thermal Monitor is Disabled, PL1 and PL2 are 253 W, AC loadline is 50 against DC 110. Memory runs at its rated 6400." width="100%"></a>
 </p>
 
-Let your AI agent look at your PC. [rigpolice-probe](https://github.com/vadyaravadim/rigpolice-probe) (beta) has an MCP server: the agent takes a snapshot of your BIOS settings and sensors, explains what stands out and compares it with the next one. Probe is read-only, so it cannot change a setting.
+Let your AI agent look at your PC. [rigpolice-probe](https://github.com/vadyaravadim/rigpolice-probe) has an MCP server: the agent takes a snapshot of your BIOS settings and sensors, explains what stands out and compares it with the next one. Probe is read-only, so it cannot change a setting.
 
 ```
 claude mcp add --scope user rigprobe -- C:\Tools\rigprobe.exe mcp
