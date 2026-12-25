@@ -21,6 +21,16 @@
 
 Every tool follows the same contract: read the script before you run it, undo file written before any change, one command to apply.
 
+### Check the result
+
+A tweak is worth keeping only if you can measure it. These free browser tests on RigPolice pair with the tools above:
+
+- After MSI mode or interrupt affinity: [Mouse Polling Rate Test](https://rigpolice.com/mouse/tests/polling-rate-test/?utm_source=github&utm_medium=readme&utm_campaign=vadyaravadim)
+- After a timer resolution change: [Refresh Rate Test](https://rigpolice.com/monitor/tests/refresh-rate-test/?utm_source=github&utm_medium=readme&utm_campaign=vadyaravadim)
+- After a ghost device cleanup: [Mouse Test](https://rigpolice.com/mouse/tests/mouse-test/?utm_source=github&utm_medium=readme&utm_campaign=vadyaravadim)
+- Before you unpark cores: [How to Disable CPU Core Parking in Windows 11, and Whether It Helps](https://rigpolice.com/system/articles/disable-cpu-core-parking/?utm_source=github&utm_medium=readme&utm_campaign=vadyaravadim)
+- Before you enable MSI mode: [How to Enable MSI Mode in Windows 11, and What It Actually Changes](https://rigpolice.com/system/articles/enable-msi-mode/?utm_source=github&utm_medium=readme&utm_campaign=vadyaravadim)
+
 ## RigPolice Probe
 
 <p align="center">
@@ -36,15 +46,5 @@ claude mcp add rigprobe -- C:\Tools\rigprobe.exe mcp --folder C:\Tools\snapshots
 `<image>` is the BIOS file of your installed version from the board vendor. Snapshots need administrator rights, so start the agent from an administrator terminal; everything it runs then has these rights too, and what it reads goes to its AI model. [Setup for other clients](https://github.com/vadyaravadim/rigpolice-probe#use-with-an-ai-client).
 
 It also works without AI, as a command line tool. Values are verified on one MSI board so far, and reports from other boards help.
-
-## Check the result
-
-A tweak is worth keeping only if you can measure it. These free browser tests on RigPolice pair with the tools above:
-
-- After MSI mode or interrupt affinity: [Mouse Polling Rate Test](https://rigpolice.com/mouse/tests/polling-rate-test/?utm_source=github&utm_medium=readme&utm_campaign=vadyaravadim)
-- After a timer resolution change: [Refresh Rate Test](https://rigpolice.com/monitor/tests/refresh-rate-test/?utm_source=github&utm_medium=readme&utm_campaign=vadyaravadim)
-- After a ghost device cleanup: [Mouse Test](https://rigpolice.com/mouse/tests/mouse-test/?utm_source=github&utm_medium=readme&utm_campaign=vadyaravadim)
-- Before you unpark cores: [How to Disable CPU Core Parking in Windows 11, and Whether It Helps](https://rigpolice.com/system/articles/disable-cpu-core-parking/?utm_source=github&utm_medium=readme&utm_campaign=vadyaravadim)
-- Before you enable MSI mode: [How to Enable MSI Mode in Windows 11, and What It Actually Changes](https://rigpolice.com/system/articles/enable-msi-mode/?utm_source=github&utm_medium=readme&utm_campaign=vadyaravadim)
 
 Also: [rigpolice-embed](https://github.com/vadyaravadim/rigpolice-embed), a zero-build WordPress block that embeds the RigPolice tests on any site.
