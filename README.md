@@ -40,10 +40,10 @@ A tweak is worth keeping only if you can measure it. These free browser tests on
 Let your AI agent look at your PC. [rigpolice-probe](https://github.com/vadyaravadim/rigpolice-probe) (beta) has an MCP server: the agent takes a snapshot of your BIOS settings and sensors, explains what stands out and compares it with the next one. Probe is read-only, so it cannot change a setting.
 
 ```
-claude mcp add rigprobe -- C:\Tools\rigprobe.exe mcp --folder C:\Tools\snapshots --image C:\Tools\<image>
+claude mcp add --scope user rigprobe -- C:\Tools\rigprobe.exe mcp
 ```
 
-`<image>` is the BIOS file of your installed version from the board vendor. Snapshots need administrator rights, so start the agent from an administrator terminal; everything it runs then has these rights too, and what it reads goes to its AI model. [Setup for other clients](https://github.com/vadyaravadim/rigpolice-probe#use-with-an-ai-client).
+Start the agent as usual, not as administrator: Windows asks for these rights each time the agent takes a snapshot. For BIOS settings, unpack the BIOS file of your installed version from the board vendor into `%USERPROFILE%\rigprobe\bios`. What the agent reads goes to its AI model. [Setup for other clients](https://github.com/vadyaravadim/rigpolice-probe#use-with-an-ai-client).
 
 It also works without AI, as a command line tool. Values are verified on one MSI board so far, and reports from other boards help.
 
